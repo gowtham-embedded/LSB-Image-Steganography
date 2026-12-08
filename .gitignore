@@ -1,0 +1,6 @@
+*.out
+*.o
+a.out
+steganography
+stego.bmp
+output.txt
