@@ -38,10 +38,10 @@ Decode the secret file from the stego image:
 ## Screenshots
 
 ### Encode
-![Encode Secret File](screenshots/encode.png)
+[screenshots/encode.png.png]
 
 ### Decode
-![Decode Secret File](screenshots/decode.png)
+[screenshots/decode.png.png]
 
 ## Author
 Gowtham S — [GitHub](https://github.com/gowtham-embedded) | [LinkedIn](https://www.linkedin.com/in/gowtham-s-01b81a289/)
