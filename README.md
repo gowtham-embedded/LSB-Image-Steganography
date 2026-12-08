@@ -43,5 +43,6 @@ Decode the secret file from the stego image:
 ### Decode
 [screenshots/decode.png.png]
 
+
 ## Author
 Gowtham S — [GitHub](https://github.com/gowtham-embedded) | [LinkedIn](https://www.linkedin.com/in/gowtham-s-01b81a289/)
