@@ -38,10 +38,13 @@ Decode the secret file from the stego image:
 ## Screenshots
 
 ### Encode
-[screenshots/encode.png.png]
+<img width="1920" height="532" alt="encode png" src="https://github.com/user-attachments/assets/d75abf43-f609-49fa-980f-4641e2405358" />
+
+
 
 ### Decode
-[screenshots/decode.png.png]
+<img width="1920" height="500" alt="decode png" src="https://github.com/user-attachments/assets/c98f0bdd-65d6-438b-8847-b8d1dbbe23bd" />
+
 
 
 ## Author
